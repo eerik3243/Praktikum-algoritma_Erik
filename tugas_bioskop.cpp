@@ -11,7 +11,6 @@ int main() {
         case 'V' : harga = 60000;break;
         case 'I' : harga = 85000;break;
         default : cout << "STUDIO TIDAK TERSEDIA";
-        return 0;
     }
 
     int total = harga * jumlah;
